@@ -1,0 +1,1 @@
+export default function App(){return <div style={{padding:'40px',fontFamily:'Arial',background:'#020617',color:'white',minHeight:'100vh'}}><h1 style={{color:'#fbbf24'}}>SAW Enterprise</h1><h2>Premium Live Website</h2><p>Internet • CCTV • Software • IT Products • Courses</p><p>+91 9528971710 | info@sawenterprise.com</p></div>}
